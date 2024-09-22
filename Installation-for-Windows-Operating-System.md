@@ -50,18 +50,21 @@ For a convenient and user-friendly installation follow these steps:
 </div>
 
 11. Wait for the installation of PyMOL-open-source-setup to finish (This step takes around 2 minutes to complete).
-
-12. Click on _OK_ and PyMOL will be launched automatically.
 <div id='header' align='center'>
   <img src='https://github.com/kullik01/PyMOL-open-source-setup/blob/main/assets/wiki_images/part_10.png' width='1000'/>
 </div>
 
+12. Click on _OK_ and PyMOL will be launched automatically.
 <div id='header' align='center'>
   <img src='https://github.com/kullik01/PyMOL-open-source-setup/blob/main/assets/wiki_images/part_11.png' width='1000'/>
 </div>
 
-13. Following the termination of PyMOL, the application may be reinitiated via the desktop icon.
 <div id='header' align='center'>
   <img src='https://github.com/kullik01/PyMOL-open-source-setup/blob/main/assets/wiki_images/part_12.png' width='1000'/>
+</div>
+
+13. Following the termination of PyMOL, the application may be reinitiated via the desktop icon.
+<div id='header' align='center'>
+  <img src='https://github.com/kullik01/PyMOL-open-source-setup/blob/main/assets/wiki_images/part_13.png' width='1000'/>
 </div>
 
