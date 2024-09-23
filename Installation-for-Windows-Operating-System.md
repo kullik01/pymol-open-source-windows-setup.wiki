@@ -1,6 +1,6 @@
 For a convenient and user-friendly installation follow these steps:
 
-1. Download the _pymol-3_0_0-bin-win64.exe_. Click [here](https://github.com/kullik01/PyMOL-open-source-setup/releases/tag/v1.0.0/pymol-3_0_0-bin-win64.exe) to automatically start the download. The download will take several minutes to download depending on your internet connection.
+1. Download the _pymol-3_0_0-bin-win64.exe_. Click [here](https://github.com/kullik01/PyMOL-open-source-setup/releases/download/v1.0.0/pymol-3_0_0-bin-win64.exe) to automatically start the download. The download will take several minutes to download depending on your internet connection.
 
 2. After the download finished open a Windows explorer window and navigate to _Downloads_.
    
