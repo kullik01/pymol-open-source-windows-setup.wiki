@@ -6,7 +6,7 @@ Install location: `C:\Users\<Username>\AppData\Roaming\PyMOL-Open-Source\bin`
 
 2. After the download finished open a Windows explorer window and navigate to _Downloads_.
    
-3. Double-click on the file _pymol-3_0_0-bin-win64.exe_ to start the setup.
+3. Double-click on the file _PyMOL_Open_source_v3.1.0a0_WINx64_setup.exe_ to start the setup.
 <div id='header' align='center'>
   <img src='https://github.com/kullik01/pymol-open-source-windows-setup/blob/main/assets/wiki_images/wiki_image_1.png' width='1000'/>
 </div>
